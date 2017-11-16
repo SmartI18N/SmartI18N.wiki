@@ -1,0 +1,1 @@
+Für die Anbindung von SmartI18N existieren verschiedene SDK's
